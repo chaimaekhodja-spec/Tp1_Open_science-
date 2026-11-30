@@ -1,2 +1,4 @@
-# Tp1_Open_science-
-Analyse de courbes de croissance bactérienne 
+Courbes de croissance bactérienne
+.Objectif une  Description des données
+de DO600,  mesure horaire pendant 12 h.
+la licence MIT 
